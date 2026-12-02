@@ -1,0 +1,993 @@
+/* General */
+
+.ub-text-left {
+	text-align: left;
+}
+
+.ub-text-right {
+	text-align: right;
+}
+
+.ub-text-center {
+	text-align: center;
+}
+
+.ub-text-justify {
+	text-align: justify;
+}
+
+.ub-text-nowrap {
+	white-space: nowrap;
+}
+
+.ub-text-lowercase {
+	text-transform: lowercase;
+}
+
+.ub-text-uppercase {
+	text-transform: uppercase;
+}
+
+.ub-text-capitalize {
+	text-transform: capitalize;
+}
+
+.ub-text-muted {
+	color: #777;
+}
+
+.ub-text-primary {
+	color: #428bca;
+}
+
+a.ub-text-primary:hover {
+	color: #3071a9;
+}
+
+.ub-text-success {
+	color: #3c763d;
+}
+
+a.ub-text-success:hover {
+	color: #2b542c;
+}
+
+.ub-text-info {
+	color: #31708f;
+}
+
+a.ub-text-info:hover {
+	color: #245269;
+}
+
+.ub-text-warning {
+	color: #8a6d3b;
+}
+
+a.ub-text-warning:hover {
+	color: #66512c;
+}
+
+.ub-text-danger {
+	color: #dd3d36;
+}
+
+a.ub-text-danger:hover {
+	color: #843534;
+}
+
+.ub-img-responsive {
+	display: block;
+	max-width: 100%;
+	height: auto;
+}
+
+.ub-center-block {
+	display: block;
+	margin-right: auto;
+	margin-left: auto;
+}
+
+.ub-pull-right {
+	float: right !important;
+}
+
+.ub-pull-left {
+	float: left !important;
+}
+
+.ub-show {
+	display: block !important;
+}
+
+.ub-hidden {
+	display: none !important;
+	visibility: hidden !important;
+}
+
+.ub-invisible {
+	visibility: hidden;
+}
+
+.ub-text-hide {
+	font: 0/0 a;
+	color: transparent;
+	text-shadow: none;
+	background-color: transparent;
+	border: 0;
+}
+
+.ub-affix {
+	position: fixed;
+}
+
+.ub-img-rounded {
+	border-radius: 6px;
+}
+
+.ub-img-thumbnail {
+	display: inline-block;
+	max-width: 100%;
+	height: auto;
+	padding: 4px;
+	line-height: 1.42857143;
+	background-color: #fff;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+	-webkit-transition: all .2s ease-in-out;
+	-o-transition: all .2s ease-in-out;
+	transition: all .2s ease-in-out;
+}
+
+.ub-img-circle {
+	border-radius: 50%;
+}
+
+.ub-clear {
+	clear: both;
+}
+
+.ub-no-border {
+	border-width: 0 !important;
+}
+
+.ub-no-border-top {
+	border-top-width: 0 !important;
+}
+
+.ub-no-border-bottom {
+	border-bottom-width: 0 !important;
+}
+
+.ub-border-box-sizing {
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	box-sizing: border-box;
+}
+
+/* end: General */
+
+
+/* Clear */
+
+.ub-clearfix:before,
+.ub-clearfix:after,
+.ub-dl-horizontal dd:before,
+.ub-dl-horizontal dd:after,
+.ub-container:before,
+.ub-container:after,
+.ub-container-fluid:before,
+.ub-container-fluid:after,
+.ub-row:before,
+.ub-row:after,
+.form-horizontal .form-group:before,
+.form-horizontal .form-group:after,
+.ub-btn-toolbar:before,
+.ub-btn-toolbar:after,
+.ub-btn-group-vertical > .ub-btn-group:before,
+.ub-btn-group-vertical > .ub-btn-group:after,
+.ub-nav:before,
+.ub-nav:after,
+.ub-navbar:before,
+.ub-navbar:after,
+.ub-navbar-header:before,
+.ub-navbar-header:after,
+.ub-navbar-collapse:before,
+.ub-navbar-collapse:after,
+.ub-pager:before,
+.ub-pager:after,
+.ub-panel-body:before,
+.ub-panel-body:after,
+.ub-modal-footer:before,
+.ub-modal-footer:after {
+	display: table;
+	content: " ";
+}
+
+.ub-clearfix:after,
+.ub-dl-horizontal dd:after,
+.ub-container:after,
+.ub-container-fluid:after,
+.ub-row:after,
+.form-horizontal .form-group:after,
+.ub-btn-toolbar:after,
+.ub-btn-group-vertical > .ub-btn-group:after,
+.ub-nav:after,
+.ub-navbar:after,
+.ub-navbar-header:after,
+.ub-navbar-collapse:after,
+.ub-pager:after,
+.ub-panel-body:after,
+.ub-modal-footer:after {
+	clear: both;
+}
+
+/* end: Clear */
+
+/* (x) button */
+
+.ub-x.dashicons:before {
+	content: "\f153";
+}
+.ub-x.dashicons {
+	font-size: 16px;
+	line-height: 1.3;
+	color: #AAAAAA;
+	cursor: pointer;
+}
+.ub-x.dashicons:hover,
+.ub-x.dashicons:active {
+	color: #CC0000;
+}
+
+/* end: (x) button */
+
+
+/* wp link */
+
+a.ub-wp-link,
+.ub-wp-link-color {
+	color: #0074a2;
+	-webkit-transition-property: border,background,color;
+	transition-property: border,background,color;
+	-webkit-transition-duration: .05s;
+	transition-duration: .05s;
+	-webkit-transition-timing-function: ease-in-out;
+	transition-timing-function: ease-in-out;
+}
+
+a.ub-wp-link:active,
+a.ub-wp-link:focus {
+	outline: thin dotted;
+}
+
+a.ub-wp-link:active,
+a.ub-wp-link:hover {
+	color: #2ea2cc;
+}
+
+/* end: wp link */
+
+
+/* Animations */
+
+/* fwGrowIn */
+
+@-webkit-keyframes fwGrowIn {
+	0% {
+		opacity: 0;
+		-webkit-transform: scale(.7);
+		transform: scale(.7);
+	}
+
+	100% {
+		-webkit-transform: scale(1);
+		transform: scale(1);
+	}
+}
+
+@keyframes fwGrowIn {
+	0% {
+		opacity: 0;
+		-webkit-transform: scale(.7);
+		-ms-transform: scale(.7);
+		transform: scale(.7);
+	}
+
+	100% {
+		-webkit-transform: scale(1);
+		-ms-transform: scale(1);
+		transform: scale(1);
+	}
+}
+
+.ub-animation-grow-in {
+	-webkit-animation: fwGrowIn .3s ease-in-out;
+	-moz-animation: fwGrowIn .3s ease-in-out;
+	-ms-animation: fwGrowIn .3s ease-in-out;
+	-o-animation: fwGrowIn .3s ease-in-out;
+	animation: fwGrowIn .3s ease-in-out;
+}
+
+/* end: fwGrowIn */
+
+/* fwDropIn */
+
+@-webkit-keyframes fwDropIn {
+	0% {
+		opacity: 0;
+		-webkit-transform: scale(1.3);
+		-ms-transform: scale(1.3);
+		transform: scale(1.3);
+	}
+
+	100% {
+		opacity: 1;
+		-webkit-transform: scale(1);
+		-ms-transform: scale(1);
+		transform: scale(1);
+	}
+}
+
+@keyframes fwDropIn {
+	0% {
+		opacity: 0;
+		-webkit-transform: scale(1.3);
+		-ms-transform: scale(1.3);
+		transform: scale(1.3);
+	}
+
+	100% {
+		opacity: 1;
+		-webkit-transform: scale(1);
+		-ms-transform: scale(1);
+		transform: scale(1);
+	}
+}
+
+/* end: fwDropIn */
+
+/* fwGrowOut */
+
+@-webkit-keyframes fwGrowOut {
+	0% {
+		-webkit-transform: scale(1);
+		transform: scale(1);
+	}
+
+	100% {
+		opacity: 0;
+		-webkit-transform: scale(.7);
+		transform: scale(.7);
+	}
+}
+
+@keyframes fwGrowOut {
+	0% {
+		-webkit-transform: scale(1);
+		-ms-transform: scale(1);
+		transform: scale(1);
+	}
+
+	100% {
+		opacity: 0;
+		-webkit-transform: scale(.7);
+		-ms-transform: scale(.7);
+		transform: scale(.7);
+	}
+}
+
+.ub-animation-grow-out {
+	-webkit-animation: fwGrowOut .3s ease-in-out;
+	-moz-animation: fwGrowOut .3s ease-in-out;
+	-ms-animation: fwGrowOut .3s ease-in-out;
+	-o-animation: fwGrowOut .3s ease-in-out;
+	animation: fwGrowOut .3s ease-in-out;
+
+	-webkit-animation-fill-mode: forwards; /* Chrome, Safari, Opera */
+	animation-fill-mode: forwards;
+}
+
+/* end: fwGrowOut */
+
+/* zoomIn */
+
+@-webkit-keyframes fwZoomIn {
+	0% {
+		opacity: 0;
+		-webkit-transform: scale3d(.3, .3, .3);
+		transform: scale3d(.3, .3, .3);
+	}
+
+	50% {
+		opacity: 1;
+	}
+}
+
+@keyframes fwZoomIn {
+	0% {
+		opacity: 0;
+		-webkit-transform: scale3d(.3, .3, .3);
+		transform: scale3d(.3, .3, .3);
+	}
+
+	50% {
+		opacity: 1;
+	}
+}
+
+.ub-animation-zoom-in {
+	-webkit-animation-name: fwZoomIn;
+	animation-name: fwZoomIn;
+
+	-webkit-animation-duration: 300ms;
+	animation-duration: 300ms;
+}
+
+/* end: zoomIn */
+
+/* fadeIn */
+
+@-webkit-keyframes fwFadeIn {
+	0% {opacity: 0;}
+	100% {opacity: 1;}
+}
+
+@keyframes fwFadeIn {
+	0% {opacity: 0;}
+	100% {opacity: 1;}
+}
+
+/* end: fadeIn */
+
+/* fwReverseRotate180 */
+
+@-webkit-keyframes fwRotateReverse180 /* Safari and Chrome */ {
+	0% {
+		-ms-transform: rotate(0deg);
+		-moz-transform: rotate(0deg);
+		-webkit-transform: rotate(0deg);
+		-o-transform: rotate(0deg);
+		transform: rotate(0deg);
+	}
+	50% {
+		-ms-transform: rotate(-180deg);
+		-moz-transform: rotate(-180deg);
+		-webkit-transform: rotate(-180deg);
+		-o-transform: rotate(-180deg);
+		transform: rotate(-180deg);
+	}
+	100% {
+		-ms-transform: rotate(-360deg);
+		-moz-transform: rotate(-360deg);
+		-webkit-transform: rotate(-360deg);
+		-o-transform: rotate(-360deg);
+		transform: rotate(-360deg);
+	}
+}
+
+@keyframes fwRotateReverse180 {
+	0% {
+		-ms-transform: rotate(0deg);
+		-moz-transform: rotate(0deg);
+		-webkit-transform: rotate(0deg);
+		-o-transform: rotate(0deg);
+		transform: rotate(0deg);
+	}
+	50% {
+		-ms-transform: rotate(-180deg);
+		-moz-transform: rotate(-180deg);
+		-webkit-transform: rotate(-180deg);
+		-o-transform: rotate(-180deg);
+		transform: rotate(-180deg);
+	}
+	100% {
+		-ms-transform: rotate(-360deg);
+		-moz-transform: rotate(-360deg);
+		-webkit-transform: rotate(-360deg);
+		-o-transform: rotate(-360deg);
+		transform: rotate(-360deg);
+	}
+}
+
+.ub-animation-rotate-reverse-180 {
+	-webkit-animation: fwRotateReverse180 2s ease infinite;
+	-moz-animation: fwRotateReverse180 2s ease infinite;
+	-ms-animation: fwRotateReverse180 2s ease infinite;
+	-o-animation: fwRotateReverse180 2s ease infinite;
+	animation: fwRotateReverse180 2s ease infinite;
+}
+
+/* end: fwReverseRotate180 */
+
+/* end: Animations */
+
+
+/* modal */
+
+body > .ub-modal > .media-modal {
+	z-index: 100001;
+}
+
+body > .ub-modal > .media-modal-backdrop {
+	z-index: 100000; /* bigger than #wpadminbar */
+}
+
+body.wp-customizer > div.ub-modal > .media-modal {
+	z-index: 500002;
+}
+
+body.wp-customizer > div.ub-modal > .media-modal-backdrop {
+	z-index: 500001; /* bigger than .wp-full-overlay */
+}
+
+body.wp-customizer > div:not(.ub-modal) > .media-modal { /* media upload modal */
+	z-index: 561001;
+}
+
+body.wp-customizer > div:not(.ub-modal) > .media-modal-backdrop {
+	z-index: 561000; /* bigger than .wp-customizer .media-modal */
+}
+
+.ub-modal .media-modal-close:focus {
+	-webkit-box-shadow: none;
+	box-shadow: none;
+}
+
+/* open animation */
+
+.ub-modal > .media-modal-backdrop {
+	opacity: 0;
+
+	-webkit-transition: opacity .3s ease-in-out; /* For Safari 3.1 to 6.0 */
+	transition: opacity .3s ease-in-out;
+}
+
+.ub-modal.ub-modal-backdrop-light > .media-modal-backdrop {
+	background-color: #fff;
+}
+
+.ub-modal.ub-modal-backdrop-dark > .media-modal-backdrop {
+	background-color: #000;
+}
+
+.ub-modal.ub-modal-open > .media-modal-backdrop {
+	opacity: .7; /* must be the same as in .media-modal-backdrop {} wp style */
+
+	-webkit-transition: opacity .3s ease-in-out; /* For Safari 3.1 to 6.0 */
+	transition: opacity .3s ease-in-out;
+}
+
+/**
+ * Specificity score: 5
+ */
+.ub-modal.ub-sole-modal.ub-modal-opening > .media-modal > .media-modal-content {
+	-webkit-animation: fwGrowIn .3s ease-in-out;
+	-moz-animation: fwGrowIn .3s ease-in-out;
+	-ms-animation: fwGrowIn .3s ease-in-out;
+	-o-animation: fwGrowIn .3s ease-in-out;
+	animation: fwGrowIn .3s ease-in-out;
+}
+
+/**
+ * Specificity score: 5
+ */
+.ub-modal:not(.ub-sole-modal).ub-modal-open > .media-modal > .media-modal-content {
+	-webkit-animation: fwGrowIn .3s ease-in-out;
+	-moz-animation: fwGrowIn .3s ease-in-out;
+	-ms-animation: fwGrowIn .3s ease-in-out;
+	-o-animation: fwGrowIn .3s ease-in-out;
+	animation: fwGrowIn .3s ease-in-out;
+}
+
+/**
+ * Dirty hack to keep specificity intact
+ * Specificity score: 5.1
+ */
+body.wp-core-ui .ub-modal.ub-modal-closing > .media-modal > .media-modal-content {
+	-webkit-animation: fwGrowOut .3s ease-in-out;
+	-moz-animation: fwGrowOut .3s ease-in-out;
+	-ms-animation: fwGrowOut .3s ease-in-out;
+	-o-animation: fwGrowOut .3s ease-in-out;
+	animation: fwGrowOut .3s ease-in-out;
+
+	-webkit-animation-fill-mode: forwards; /* Chrome, Safari, Opera */
+	animation-fill-mode: forwards;
+}
+
+.ub-modal > .media-modal > .media-modal-close {
+	opacity: 0;
+
+	-webkit-transition: opacity .3s ease-in; /* For Safari 3.1 to 6.0 */
+	transition: opacity .3s ease-in;
+}
+
+.ub-modal.ub-modal-open > .media-modal > .media-modal-close {
+	opacity: 1;
+
+	-webkit-transition-duration: .6s;
+	transition-duration: .6s;
+}
+
+.ub-modal.ub-modal-open > .media-modal > .media-modal-close:focus {
+	outline: 0;
+}
+
+/* end: open animation */
+
+/* close animation */
+
+.ub-modal.ub-modal-closing > .media-modal-backdrop {
+	opacity: .0;
+}
+
+.ub-modal.ub-modal-closing > .media-modal > .media-modal-close {
+	opacity: 0;
+
+	-webkit-transition-duration: .1s;
+	transition-duration: .1s;
+}
+
+/* end: close animation */
+
+/* end: modal */
+
+
+/* Modal */
+
+/* sizes */
+
+.ub-modal.ub-modal-small > .media-modal,
+.ub-modal.ub-modal-medium > .media-modal,
+.ub-modal.ub-modal-large > .media-modal {
+	margin: auto;
+
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	box-sizing: border-box;
+}
+
+.ub-modal.ub-modal-small > .media-modal {
+	max-width: 750px;
+	max-height: 500px;
+}
+
+.ub-modal.ub-modal-medium > .media-modal {
+	max-width: 840px;
+	max-height: 660px;
+}
+
+.ub-modal.ub-modal-large > .media-modal {
+	max-width: 1200px;
+	max-height: 800px;
+}
+
+.ub-sole-modal.ub-sole-confirm-modal {
+	text-align: center;
+}
+
+.ub-sole-modal.ub-sole-confirm-modal .ub-sole-confirm-button:not(:last-child) {
+	margin-right: 10px;
+}
+
+.ub-sole-modal.ub-sole-confirm-modal .ub-sole-confirm-button {
+	min-width: 65px;
+}
+
+.ub-sole-modal.ub-sole-confirm-modal span.dashicons {
+	font-size: 60px;
+	width: 60px;
+	height: 60px;
+	margin-top: 10px;
+}
+
+.ub-sole-modal.ub-sole-confirm-modal.ub-sole-confirm-warning span.dashicons {
+	color: #e04139;
+}
+
+.ub-sole-modal.ub-sole-confirm-modal.ub-sole-confirm-info span.dashicons {
+	color: #5dab20;
+}
+
+/* end: sizes */
+
+/* tabs fixes */
+
+.ub-modal .ub-options-tabs-first-level > .ub-options-tabs-list {
+	padding: 20px 10px 0 10px;
+}
+
+.ub-modal .ub-options-tabs-wrapper > .ub-options-tabs-contents > .ub-inner > .ub-options-tab > .ub-options-tabs-wrapper > .ub-options-tabs-list {
+	padding-left: 25px;
+}
+body.rtl .ub-modal .ub-options-tabs-wrapper > .ub-options-tabs-contents > .ub-inner > .ub-options-tab > .ub-options-tabs-wrapper > .ub-options-tabs-list {
+	padding-right: 25px;
+}
+
+.ub-modal .ub-options-tabs-first-level > .ub-options-tabs-list ul li a.nav-tab {
+	background-color: #f1f1f1;
+}
+
+.ub-modal .ub-options-tabs-first-level > .ub-options-tabs-list ul li a.nav-tab:hover {
+	background-color: #f8f8f8;
+}
+
+.ub-modal .ub-options-tabs-first-level > .ub-options-tabs-list ul li.ui-state-active a.nav-tab {
+	position: relative;
+}
+
+.ub-modal .ub-options-tabs-first-level > .ub-options-tabs-list ul li.ui-state-active a.nav-tab:after {
+	position: absolute;
+	left: 0;
+	bottom: -1px;
+	display: block;
+	content: '';
+	width: 100%;
+	height: 1px;
+	background: #fff;
+	border-right: 1px solid #ccc;
+}
+
+/* end: tabs fixes */
+
+/* Hide last border */
+
+.ub-modal .media-frame-content > form {
+	position: relative;
+}
+
+.ub-modal .media-frame-content > form > .ub-backend-options-last-border-hider,
+.ub-modal .media-frame-content > form .ub-options-tabs-contents > .ub-inner > .ub-options-tab > .ub-backend-options-last-border-hider {
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	width: 100%;
+	border-bottom: 1px solid #FFFFFF;
+	z-index: 1;
+}
+body.rtl .ub-modal .media-frame-content > form > .ub-backend-options-last-border-hider,
+body.rtl .ub-modal .media-frame-content > form .ub-options-tabs-contents > .ub-inner > .ub-options-tab > .ub-backend-options-last-border-hider {
+	left: auto;
+	right: 0;
+}
+
+.ub-modal .media-frame-content > form > .ub-backend-option:last-child {
+	border-bottom: none;
+}
+
+.ub-modal .media-frame-content > form .ub-options-tabs-contents .ub-options-tabs-list {
+	padding: 0 0 0 25px;
+}
+.ub-modal .media-frame-content > form .ub-options-tabs-list > .ui-widget-header {
+	border: 0 !important;
+	background: transparent !important;
+}
+body.rtl .ub-modal .media-frame-content > form .ub-options-tabs-contents .ub-options-tabs-list {
+	padding: 0 25px 0 0;
+}
+
+body.rtl .ub-option-type-builder > .builder-items-types > .ub-builder-header-tools .pull-right,
+body.rtl .ub-option-type-builder > .builder-items-types > .ub-builder-header-tools .ub-pull-right {
+    float: left !important;
+}
+body.rtl .tf-theme-pred-tpl-add-btn-wrap {
+    margin-right: 0;
+    margin-left: 23px;
+}
+body.rtl .ub-backend-side-tabs .ub-options-tabs-first-level {
+    background-color: #e5e5e5 ;
+}
+body.rtl .ub-option-html .builder-item-type .ub-page-builder-thumb-width--3_4 > img,
+body.rtl .ub-option-html .builder-item-type .ub-page-builder-thumb-width--2_3 > img {
+    -moz-transform: scaleX(-1);
+    -o-transform: scaleX(-1);
+    -webkit-transform: scaleX(-1);
+    transform: scaleX(-1);
+    filter: FlipH;
+    -ms-filter: "FlipH";
+}
+body.rtl .pb-item-type-column.pb-item .column-title {
+    margin-left: 0;
+    margin-right: 6px;
+}
+body.rtl .ub-backend-side-tabs .ub-settings-form-header h2 {
+    display: inline-block;
+}
+body.rtl .ub-backend-side-tabs .ub-settings-form-header h2 a {
+    float: left;
+    margin-right: 10px;
+}
+body.rtl.tools_page_fw-backups .wrap>h2:first-child {
+    display: inline-block;
+}
+body.rtl.tools_page_fw-backups .wrap>h2:first-child #ub-ext-backups-status {
+    float: left;
+    margin-right: 10px;
+}
+body.rtl.tools_page_fw-backups .wrap>h2:first-child #ub-ext-backups-status img {
+    margin-left: 5px;
+}
+
+/* end: Hide last border */
+
+/* end: Modal */
+
+
+/* SoleModal */
+
+body > .ub-sole-modal > .media-modal {
+	z-index: 500000;
+	margin: auto;
+}
+
+body > .ub-sole-modal > .media-modal-backdrop {
+	z-index: 499999;
+	background-color: transparent;
+}
+
+body > .ub-sole-modal > .media-modal > .media-modal-content {
+	-webkit-box-shadow: 0 1px 10px rgba(0,0,0,.25);
+	box-shadow: 0 0px 10px rgba(0,0,0,.25);
+}
+
+body > .ub-sole-modal .ub-sole-modal-content h2 {
+	font-size: 22px;
+	line-height: initial;
+}
+
+body > .ub-sole-modal .ub-sole-modal-content h2:first-child {
+	margin-top: 0;
+}
+
+body > .ub-sole-modal .ub-sole-modal-content h2 img.wp-spinner {
+	vertical-align: baseline;
+	position: relative;
+	top: 2px;
+}
+
+body > .ub-sole-modal .ub-sole-modal-content p {
+	font-size: 13px;
+	line-height: 19px;
+}
+
+/* end: SoleModal */
+
+/* Fixed: https://github.com/ThemeFuse/Unyson/issues/2888 */
+.appearance_page_fw-settings .ub-sole-modal-content .wp-spinner{
+	-webkit-animation: fw-spin 1.2s linear infinite;
+	-moz-animation: fw-spin 1.2s linear infinite;
+	-ms-animation: fw-spin 1.2s linear infinite;
+	-o-animation: fw-spin 1.2s linear infinite;
+	animation: fw-spin 1.2s linear infinite;
+}
+@-ms-keyframes fw-spin {
+	from { -ms-transform: rotate(0deg); }
+	to { -ms-transform: rotate(360deg); }
+}
+@-moz-keyframes fw-spin {
+	from { -moz-transform: rotate(0deg); }
+	to { -moz-transform: rotate(360deg); }
+}
+@-webkit-keyframes fw-spin {
+	from { -webkit-transform: rotate(0deg); }
+	to { -webkit-transform: rotate(360deg); }
+}
+@keyframes fw-spin {
+	from {
+		transform:rotate(0deg);
+	}
+	to {
+		transform:rotate(360deg);
+	}
+}
+/* End Fixed: https://github.com/ThemeFuse/Unyson/issues/2888 */
+
+/* qtip custom style */
+
+.qtip.qtip-fw {
+	border-radius: 3px;
+	border: 5px solid #333333;
+	background-color: #333333;
+	max-width: none;
+	z-index: 100000000 !important;
+}
+
+.qtip.qtip-fw .qtip-content {
+	border: none;
+	margin: 0px;
+	padding: 0px;
+	color: #EEEEEE;
+	font-family: "Open Sans",sans-serif;
+	font-size: 13px;
+	line-height: 1.4em;
+	font-style: italic;
+}
+
+.qtip-fw .qtip-content a {
+	color: #5fc5ee;
+	text-decoration: underline;
+}
+
+.qtip-fw .qtip-content a.button.button-primary {
+	color: #ffffff;
+}
+
+.qtip.qtip-fw .qtip-content a:hover {
+	text-decoration: none;
+}
+
+.qtip.qtip-fw .qtip-content iframe {
+	display: block; /* fix: creates extra bottom padding (like image is not set as display:block) */
+}
+
+.qtip.qtip-fw.ub-tip-info {
+	max-width: 320px;
+}
+
+.qtip.qtip-fw.ub-tip-info .qtip-content {
+	padding: 15px;
+}
+
+/* end: qtip custom style */
+
+
+/* qtip-fw (x) button */
+
+.qtip.qtip-fw .ub-x.dashicons:before {
+	content: "\f158";
+}
+
+.qtip.qtip-fw .ub-x.dashicons {
+	font-size: 13px;
+	line-height: 13px;
+	height: 13px;
+	width: 13px;
+	cursor: pointer;
+	color: #fff;
+	background-color: #CC0000;
+	border-radius: 100%;
+}
+
+/* end: qtip-fw (x) button */
+
+
+/* fw.loading */
+
+#ub-loading {
+	position: fixed;
+	top: 50px;
+	right: 50px;
+	bottom: 50px;
+	left: 50px;
+	z-index: 9999999;
+	text-align: center;
+}
+
+#ub-loading.opening {
+	-webkit-animation: fwGrowIn .3s ease-in-out;
+	-moz-animation: fwGrowIn .3s ease-in-out;
+	-ms-animation: fwGrowIn .3s ease-in-out;
+	-o-animation: fwGrowIn .3s ease-in-out;
+	animation: fwGrowIn .3s ease-in-out;
+}
+
+#ub-loading.closing {
+	-webkit-animation: fwGrowOut .3s ease-in-out;
+	-moz-animation: fwGrowOut .3s ease-in-out;
+	-ms-animation: fwGrowOut .3s ease-in-out;
+	-o-animation: fwGrowOut .3s ease-in-out;
+	animation: fwGrowOut .3s ease-in-out;
+
+	-webkit-animation-fill-mode: forwards; /* Chrome, Safari, Opera */
+	animation-fill-mode: forwards;
+}
+
+#ub-loading.closed {
+	display: none;
+}
+
+#ub-loading img {
+	opacity: .4;
+}
+
+/* end: fw.loading */

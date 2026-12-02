@@ -1,0 +1,58 @@
+/*
+** Shortcodes
+*/
+@import 'shortcodes/icon-box';
+@import 'shortcodes/special-heading';
+@import 'shortcodes/number-card';
+@import 'shortcodes/price_table';
+@import 'shortcodes/quote-item';
+@import 'shortcodes/items-masonry';
+@import 'shortcodes/blog-post';
+@import 'shortcodes/shop-category';
+@import 'shortcodes/product-tabs';
+@import 'shortcodes/steps';
+@import 'shortcodes/signature';
+@import 'shortcodes/services';
+@import 'shortcodes/banner';
+@import 'shortcodes/team';
+@import 'shortcodes/parallax';
+
+
+.contact-form {
+  textarea {
+    min-height: 100px;
+  }
+}
+
+.excerpt {
+  font-size: 16px;
+  font-weight: 500;
+  color: $darkgreyColor;
+}
+
+.fw-section-title {
+  font-weight: 700;
+  line-height: 0.8;
+  word-break: initial;
+  position: absolute;
+  right: 0;
+  top: -25px;
+  bottom: -50px;
+  transform: rotate(0deg);
+  writing-mode: vertical-rl;
+  margin: 0;
+  opacity: 0.9;
+  @media (max-width: 991px) {
+    display: none;
+  }
+  @media (min-width: 1600px) {
+    right: 64px;
+  }
+  &.heading-left {
+    left: 0;
+    right: auto;
+    @media (min-width: 1600px) {
+      left: 64px;
+    }
+  }
+}

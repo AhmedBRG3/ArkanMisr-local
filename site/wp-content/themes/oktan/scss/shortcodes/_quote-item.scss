@@ -1,0 +1,345 @@
+.testimonials-image {
+  padding: 0 50px 0 110px;
+
+  @media(max-width: 1200px) {
+    padding: 0;
+  }
+
+  .quote-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    .quote-name {
+      font-weight: 500;
+      margin-top: 20px;
+      line-height: 0.8;
+    }
+
+    .quote-image {
+
+      text-align: center;
+      position: relative;
+      font-family: "Poppins", sans-serif;
+      font-weight: 400;
+      width: 80px;
+      height: 80px;
+
+      img {
+        border-radius: 50%;
+      }
+
+      &:before {
+        content: '';
+        position: absolute;
+        z-index: 2;
+        border-radius: 50%;
+        top: 40px;
+        right: -9px;
+        width: 30px;
+        height: 30px;
+        background-image: linear-gradient(to bottom, $colorMain3 0%, $colorMain 100%);
+      }
+
+      &:after {
+        content: '';
+        position: absolute;
+        z-index: 2;
+        top: 50px;
+        right: 0px;
+        width: 12px;
+        height: 12px;
+        -webkit-mask: url("../img/quote.png") no-repeat center / contain;
+        background: $lightColor;
+
+      }
+    }
+  }
+
+}
+
+.testimonials-content {
+  @media(max-width: 991px) {
+    margin-top: 30px;
+  }
+
+  blockquote {
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    max-width: 460px;
+
+    @media(max-width: 991px) {
+      max-width: 100%;
+    }
+
+    @media(max-width: 575px) {
+      text-align: center;
+    }
+
+    p {
+      margin-bottom: 0.3em;
+
+      &:before {
+        display: none;
+      }
+    }
+
+    cite {
+      font-size: 12px;
+    }
+
+  }
+}
+
+.testimonials2 {
+  .quote-item {
+    text-align: center;
+
+    .quote-image img {
+      max-width: 180px;
+      border: 10px solid $lightColor;
+      border-radius: 50%;
+      box-shadow: 0 8px 30px rgba(black, 0.13);
+    }
+
+    .quote-name {
+      margin-top: 20px;
+      font-weight: 500;
+
+      @media (min-width: 992px) {
+        margin-top: 33px;
+      }
+    }
+
+    .quote-content {
+      position: relative;
+      margin: 20px auto 0;
+      max-width: 750px;
+
+      @media (min-width: 992px) {
+        margin: 28px auto 0;
+      }
+
+      &:before {
+        content: '';
+        display: inline-block;
+        position: relative;
+        -webkit-mask: url("../img/quote.png") no-repeat center / contain;
+        background: $darkgreyColor;
+        width: 30px;
+        height: 26px;
+        margin-bottom: 23px;
+      }
+    }
+  }
+
+  .owl-dots {
+    margin-top: 20px;
+
+    @media (min-width: 992px) {
+      margin-top: 40px;
+    }
+
+    .owl-dot {
+      span {
+        width: 8px;
+        height: 8px;
+        background-color: transparent;
+        border: 1px solid $darkgreyColor;
+        margin: 0 5px;
+      }
+
+      &:hover,
+      &.active {
+        span {
+          opacity: 1;
+          background-color: $darkgreyColor;
+        }
+      }
+    }
+  }
+}
+
+.ds,
+.cs {
+  .testimonials2 .quote-content:before {
+    background: $lightColor;
+  }
+
+  .owl-carousel .owl-dots .owl-dot {
+    span {
+      background-color: $darkColor;
+      border: 1px solid;
+      border-color: $darkColor;
+    }
+
+    &:hover,
+    &.active {
+      span {
+        background-color: $lightColor;
+        border-color: $lightColor;
+        opacity: 1;
+      }
+    }
+  }
+}
+
+.testimonials3 {
+  @media (max-width: 767px) {
+    padding-top: 30px;
+  }
+
+  .owl-stage-outer {
+    margin-top: -20px;
+    padding-top: 20px;
+  }
+
+  .quote-item {
+    .top-quote {
+      margin-bottom: 0;
+      overflow: hidden;
+      height: 0;
+      transition: all 0.4s ease;
+      opacity: 0;
+      position: relative;
+      transform: translateY(50px);
+
+      .top-quote-content {
+        display: flex;
+        align-items: center;
+
+        .quote-image {
+          flex: 0 0 90px;
+          max-width: 90px;
+          margin-right: 15px;
+
+          @media (min-width: 992px) {
+            margin-right: 40px;
+          }
+
+          img {
+            border-radius: 50%;
+          }
+        }
+
+        .top-quote-block {
+          .quote-name {
+            font-weight: 700;
+            margin-top: -3px;
+            margin-bottom: 11px;
+          }
+
+          .quote-position {
+            font-weight: 500;
+          }
+        }
+      }
+    }
+
+    .bottom-quote {
+      position: relative;
+      background: $greyColor;
+      padding: 31px 31px 24px;
+
+      &:before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 38px;
+        width: 0;
+        height: 0;
+        border-style: solid;
+        border-width: 0 7px 15px;
+        border-color: transparent transparent $greyColor transparent;
+      }
+
+      p {
+        margin-bottom: 0;
+      }
+
+      .bottom-quote-block {
+        margin-top: 15px;
+        height: 65px;
+        margin-bottom: -5px;
+        overflow: hidden;
+        transition: 0.4s ease;
+        transition-property: margin, height, opacity;
+
+        @media (min-width: 992px) {
+          margin-top: 44px;
+        }
+
+        .quote-name {
+          font-weight: 700;
+          margin-top: 0;
+          margin-bottom: 11px;
+        }
+
+        .quote-position {
+          color: $fontColor;
+          font-weight: 500;
+        }
+      }
+    }
+  }
+
+  .owl-item:not(.active)+.owl-item.active {
+    .quote-item {
+      .top-quote {
+        height: 90px;
+        margin-top: -20px;
+        margin-bottom: 35px;
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .bottom-quote {
+        color: $lightColor;
+        background-color: $darkgreyColor;
+
+        &:before {
+          border-color: transparent transparent $darkColor transparent;
+          top: -14px;
+        }
+
+        .bottom-quote-block {
+          margin-top: 0;
+          margin-bottom: 0;
+          height: 0;
+          opacity: 0;
+        }
+      }
+    }
+  }
+}
+
+
+.ds {
+  .testimonials3 {
+    .quote-item {
+      .bottom-quote {
+        background: $greyColor;
+        color: $fontColor;
+
+        .quote-name {
+          color: $darkgreyColor;
+        }
+      }
+    }
+
+    .owl-item:not(.active)+.owl-item.active {
+      .quote-item {
+        .bottom-quote {
+          background-color: $lightColor;
+          color: $fontColor;
+
+          &:before {
+            border-color: transparent transparent $lightColor transparent;
+          }
+        }
+      }
+    }
+  }
+}

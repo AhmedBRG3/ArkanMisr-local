@@ -1,0 +1,346 @@
+.service-single {
+  &.with-icon {
+    position: relative;
+    transition: 0.6s ease-in-out;
+    overflow: hidden;
+    height: 100%;
+
+    &:before {
+      content: '';
+      height: 2px;
+      position: absolute;
+      top: 0;
+      left: 50%;
+      right: 50%;
+      width: 0;
+      background: $colorMain;
+      transition: 0.6s ease-in-out;
+    }
+
+    &:hover {
+      &:before {
+        width: 100%;
+        left: 0;
+        right: 0;
+      }
+    }
+
+    @media(max-width: 1200px) {
+      padding: 50px 30px 40px;
+    }
+
+
+    &.layout2 {
+      padding: 55px;
+
+      @media(max-width: 1800px) {
+        padding: 40px;
+      }
+
+      @media(max-width: 1400px) {
+        padding: 40px 20px;
+      }
+
+      @media(max-width: 1200px) {
+        padding: 40px 20px;
+      }
+
+      overflow: auto;
+      transition: none;
+      position: static;
+
+      h6,
+      h5 {
+        position: relative;
+        padding-bottom: 25px;
+        margin-top: 1.2em;
+
+        &:after {
+          content: '';
+          display: inline-block;
+          position: absolute;
+          left: 50%;
+          transform: translateX(-50%);
+          bottom: 0;
+          background: $colorMain;
+          width: 50px;
+          height: 2px;
+
+        }
+      }
+
+      a.btn {
+        margin-top: 28px;
+        min-width: 40px;
+        border-radius: 50%;
+        padding: 10px 0px;
+      }
+    }
+
+
+
+  }
+}
+
+.service-v2 {
+  $opacity: 1;
+
+  @media(max-width: 1660px) and (min-width: 1200px) {
+    .col-xl-2 {
+      flex: 0 0 33.333%;
+      max-width: 33.333%;
+    }
+  }
+
+  [class*="col-"] {
+    &.text-sm-left {
+      @media(min-width: 576px) {
+        h5 {
+          &:after {
+            left: 0;
+            transform: none;
+          }
+        }
+      }
+
+    }
+
+    &.text-sm-right {
+      h5 {
+        &:after {
+          right: 0;
+          left: auto;
+          transform: none;
+        }
+      }
+    }
+
+    @for $i from 1 through 6 {
+      &:nth-child(#{$i}) {
+        .service-single.with-icon.layout2 {
+          background: rgba($darkColorRgb, $opacity);
+
+          &:before {
+            display: none;
+          }
+
+          &:hover {
+            background-image: linear-gradient(to top, $colorMain 0%, $colorMain3 100%);
+
+            .icon-styled {
+              i {
+                -webkit-text-fill-color: $lightColor;
+              }
+
+            }
+
+            h6,
+            h5 {
+              &:hover {
+                a {
+                  color: $darkColor;
+                }
+              }
+
+              &:after {
+                background: $lightColor;
+              }
+            }
+          }
+
+          .icon-styled {
+            i {
+              background: linear-gradient(to top, $colorMain 0%, $colorMain3 100%);
+              -webkit-background-clip: text;
+              -webkit-text-fill-color: transparent;
+            }
+          }
+        }
+      }
+
+      $opacity: $opacity - 0.2;
+    }
+  }
+
+}
+
+.ls {
+  .service-v2 {
+    $opacity: 1;
+
+    [class*="col-"] {
+      @for $i from 1 through 6 {
+        &:nth-child(#{$i}) {
+          .service-single.with-icon.layout2 {
+            background: rgba($backgroundColor, $opacity);
+
+            &:hover {
+              background-image: linear-gradient(to top, $colorMain 0%, $colorMain3 100%);
+
+              h5,
+              h6 {
+                &:after {
+                  background: $lightColor;
+                }
+
+
+              }
+
+              p {
+                color: $lightColor;
+              }
+            }
+
+          }
+        }
+
+        $opacity: $opacity - 0.2;
+      }
+    }
+
+  }
+}
+
+.service-count {
+  counter-reset: step;
+}
+
+//Shortcode image layout
+.owl-item {
+  .service-loop-item3 {
+    height: 100%;
+  }
+}
+
+.service-loop-item3 {
+  .media-links {
+    z-index: 0;
+
+    &:before {
+      opacity: 1;
+      background: linear-gradient(0deg, rgba(black, 0.2), rgba(black, 0.2))
+    }
+  }
+
+  .service-item {
+    position: relative;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+
+    .item-media {
+      &:before {
+        content: counter(step, decimal-leading-zero);
+        counter-increment: step;
+        font-family: "Work Sans", sans-serif;
+        font-size: 90px;
+        font-weight: 100;
+        position: absolute;
+        bottom: -17px;
+        left: -25px;
+        color: $lightColor;
+        z-index: 10;
+        transition: 0.2s ease-in-out;
+      }
+    }
+
+    .item-content {
+      margin-top: 30px;
+      padding: 40px 30px 36px;
+    }
+  }
+
+  &:hover {
+    .service-item .item-media:before {
+      left: 0;
+    }
+  }
+
+}
+
+.owl-service,
+.isotope-service {
+  @media (min-width: 768px) {
+
+    .owl-item:nth-child(2n) .service-loop-item3 .service-item,
+    .service-loop-item3:nth-child(2n) .service-item {
+      flex-direction: column-reverse;
+
+      .item-content {
+        margin-top: 0;
+        margin-bottom: 30px;
+      }
+    }
+  }
+
+  .owl-item:nth-child(4n+3) .service-loop-item3 .service-item,
+  .service-loop-item3:nth-child(4n+3) .service-item {
+    height: 100%;
+
+    .item-media {
+      height: 100%;
+
+      &:before {
+        top: -17px;
+        bottom: auto;
+      }
+
+      img {
+        height: 100%;
+      }
+    }
+
+    .item-content {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 100%;
+      padding: 5px 30px;
+      margin-top: 0;
+      background-color: transparent;
+      box-shadow: none;
+
+      h6 a {
+        color: $lightColor;
+
+        &:hover {
+          color: $colorMain;
+        }
+      }
+    }
+  }
+}
+
+.owl-carousel.service-count.owl-service {
+  .owl-stage {
+    display: flex;
+  }
+}
+
+.service-loop-item4,
+.fw-service {
+  .media-body {
+    @media (max-width: 575px) {
+      padding-top: 20px;
+    }
+
+    .service-title {
+      margin-top: -5px;
+      margin-bottom: 19px;
+    }
+
+    p {
+      color: $darkColor;
+    }
+  }
+
+  @media (max-width: 991px) {
+    .item-media+.item-content {
+      padding-top: 30px;
+    }
+  }
+}

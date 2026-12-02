@@ -1,0 +1,14 @@
+#ub-ext-backups-log #ub-ext-backups-log-show-button .button-hide,
+#ub-ext-backups-log #ub-ext-backups-log-list {
+	display: none;
+}
+
+#ub-ext-backups-log.show-list #ub-ext-backups-log-show-button .button-view {
+	display: none;
+}
+#ub-ext-backups-log.show-list #ub-ext-backups-log-show-button .button-hide {
+	display: inline;
+}
+#ub-ext-backups-log.show-list #ub-ext-backups-log-list {
+	display: block;
+}

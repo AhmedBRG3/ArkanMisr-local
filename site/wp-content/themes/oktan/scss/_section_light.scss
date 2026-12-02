@@ -1,0 +1,27 @@
+.ls {
+    .color-icon.bg-icon {
+    background-color: #ececec;
+  }
+
+  .pricing-plan [class*='btn-outline-'] {
+    background-color: $lightColor;
+    &:hover {
+      background-color: $lightColor;
+    }
+  }
+  .bubble{
+    background: rgba($colorMain, 0.25);
+  }
+
+  .owl-carousel .owl-dots .owl-dot {
+    &.active span,
+    &:hover span {
+      background-color: $darkColor;
+    }
+  }
+
+  .color-light {
+    color: $lightColor;
+  }
+
+}

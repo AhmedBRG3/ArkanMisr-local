@@ -1,0 +1,12 @@
+[13-Jan-2025 03:53:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/yz3ue3f8c4kq/public_html/arkanmisr.com/wp-content/themes/oktan/index.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/yz3ue3f8c4kq/public_html/arkanmisr.com/wp-content/themes/oktan/index.php on line 15
+[22-Mar-2026 10:06:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/yz3ue3f8c4kq/public_html/arkanmisr.com/wp-content/themes/oktan/index.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/yz3ue3f8c4kq/public_html/arkanmisr.com/wp-content/themes/oktan/index.php on line 15
+[22-Mar-2026 10:15:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/yz3ue3f8c4kq/public_html/arkanmisr.com/wp-content/themes/oktan/index.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/yz3ue3f8c4kq/public_html/arkanmisr.com/wp-content/themes/oktan/index.php on line 15

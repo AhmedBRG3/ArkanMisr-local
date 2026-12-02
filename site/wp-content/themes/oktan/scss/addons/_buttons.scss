@@ -1,0 +1,195 @@
+/*
+** Buttons
+ */
+.btn:hover {
+  cursor: pointer;
+}
+
+.btn.focus,
+.btn:focus {
+  box-shadow: none;
+}
+
+.btn-secondary {
+  border-color: $borderColor;
+  color: $darkgreyColor;
+}
+
+/*color background buttons*/
+.btn-maincolor,
+.btn-maincolor2,
+.btn-maincolor3,
+.btn-dark,
+.btn-darkgrey,
+.btn-gradient {
+  color: $lightColor;
+}
+
+.btn-maincolor {
+  background-color: $colorMain;
+}
+
+.btn-maincolor2 {
+  background-color: $colorMain2;
+}
+
+.btn-maincolor3 {
+  background-color: $colorMain3;
+}
+
+.btn-gradient {
+  background-image: linear-gradient(to right, $colorMain 0%, $colorMain3 50%, $colorMain 100%);
+  background-size: 200% auto;
+  transition: 0.5s;
+
+  &:hover {
+    background-position: right center;
+    color: $lightColor;
+    background-color: transparent;
+    border-color: transparent;
+  }
+}
+
+.btn-darkgrey {
+  background-color: $greyColor;
+  color: $darkgreyColor;
+}
+
+.btn-dark {
+  background-color: $darkgreyColor;
+  border-color: $darkgreyColor;
+
+  &:hover {
+    background-color: transparent;
+    border-color: $darkgreyColor;
+    color: $darkgreyColor;
+  }
+}
+
+/*color outline buttons*/
+.btn-outline-maincolor,
+.btn-outline-maincolor2,
+.btn-outline-maincolor3,
+.btn-outline-darkgrey {
+  background-color: transparent;
+  transition: all 0.3s ease;
+  color: $darkgreyColor;
+}
+
+.btn-outline-maincolor {
+  border-color: $colorMain;
+}
+
+.btn-outline-maincolor2 {
+
+  border-color: $colorMain2;
+}
+
+.btn-outline-maincolor3 {
+
+  border-color: $colorMain3;
+}
+
+.btn-outline-darkgrey {
+  border-color: $greyColor;
+}
+
+.btn-outline-dark {
+  border-color: $darkgreyColor;
+  color: $darkgreyColor;
+
+  &:hover {
+    background-color: $darkgreyColor;
+    border-color: $darkgreyColor;
+  }
+
+  &:not(:disabled):not(.disabled):active:focus {
+    box-shadow: none;
+  }
+}
+
+.wp-block-button {
+  margin-bottom: 10px;
+
+  &.is-style-outline {
+    .wp-block-button__link {
+      background: $lightColor;
+      border: 2px solid $colorMain;
+      color: $fontColor  !important;
+
+      &:hover {
+        background: $colorMain;
+      }
+    }
+
+  }
+
+  .wp-block-button__link {
+    background-image: linear-gradient(to right, $colorMain 0%, $colorMain3 50%, $colorMain 100%);
+    background-size: 200% auto;
+    transition: 0.5s;
+    font-weight: 500;
+    color: $lightColor  !important;
+
+    &:hover {
+      background-position: right center;
+      color: $lightColor  !important;
+
+    }
+  }
+}
+
+.btn-link {
+  color: $darkgreyColor;
+  font-weight: 700;
+  font-size: 14px;
+
+  &:after {
+    content: '\e91e';
+    font-family: "icomoon";
+    font-size: 7px;
+    font-weight: 100;
+    margin-left: 9px;
+    position: relative;
+    top: -1px;
+  }
+
+  &:hover {
+    color: $colorMain;
+    text-decoration: none;
+  }
+
+  &:active {
+    text-decoration: none;
+  }
+}
+
+.wp-block-calendar {
+  position: relative;
+
+  caption {
+    text-align: center;
+  }
+
+  nav.wp-calendar-nav {
+    position: absolute;
+    left: 0;
+    bottom: 12px;
+    width: 100%;
+    text-align: left;
+
+    a {
+      text-decoration: none;
+      color: $darkColor;
+
+      &:hover {
+        color: $colorMain;
+      }
+    }
+
+    .wp-calendar-nav-next {
+      right: 0;
+      position: absolute;
+    }
+  }
+}

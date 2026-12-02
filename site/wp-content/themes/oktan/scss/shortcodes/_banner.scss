@@ -1,0 +1,181 @@
+/*
+** Banner
+*/
+
+.theme-banner {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+
+  .image-on-banner {
+    position: absolute;
+    z-index: 1;
+    pointer-events: none;
+    transition: 1s all;
+
+    &.image-middle-left {
+      top: 50%;
+      left: 0;
+      transform: translate(-40px, -50%);
+    }
+
+    &.image-middle-right {
+      top: 50%;
+      right: 0;
+      transform: translate(40px, -50%);
+    }
+
+    &.image-bottom-left {
+      bottom: 0;
+      left: 0;
+      transform: translate(-40px, 40px);
+    }
+
+    &.image-bottom-right {
+      bottom: 0;
+      right: 0;
+      transform: translate(40px, 40px);
+    }
+  }
+
+  .banner-image {
+    transition: 0.3s;
+  }
+
+  .banner-content {
+    &.content-absolute {
+      position: absolute;
+      width: 100%;
+      padding: 0 30px;
+      z-index: 10;
+
+      &.content-top {
+        top: 38px;
+      }
+
+      &.content-middle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        height: 100%;
+        top: 0;
+        left: 0;
+        right: 0;
+      }
+
+      &.content-bottom {
+        bottom: 30px;
+      }
+    }
+
+    .banner-subtitle {
+      margin-bottom: -1px;
+    }
+
+    .banner-title {
+      font-size: 26px;
+      font-weight: 700;
+      margin-top: 0;
+      display: inline-block;
+      transition: 0.15s;
+    }
+
+    .photoswipe-link.video-link {
+      position: relative;
+      display: inline-block;
+      width: 50px;
+      height: 50px;
+      line-height: 50px;
+      border: 1px solid $darkColor;
+      border-radius: 50px;
+    }
+  }
+
+  >a {
+    &:before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      right: 0;
+      width: 100%;
+      height: 100%;
+      background-color: $darkColor;
+      opacity: 0;
+      transition: 0.2s ease-in;
+    }
+
+    &:hover {
+      &:before {
+        opacity: 0.1;
+      }
+
+      .banner-title {
+        &:hover {
+          opacity: 0.8;
+        }
+      }
+    }
+  }
+
+  &:hover {
+    .image-on-banner {
+      &.image-middle-left {
+        transform: translate(0px, -50%) scale(1.05);
+      }
+
+      &.image-bottom-left,
+      &.image-bottom-right {
+        transform: translate(0) scale(1.05);
+      }
+    }
+  }
+
+  &.banner-with-link {
+    h5:after {
+      content: '\f105';
+      font-family: 'FontAwesome';
+      font-weight: 100;
+      font-size: 16px;
+      line-height: 1;
+      margin-left: 10px;
+    }
+  }
+}
+
+.theme-banner2 {
+  position: relative;
+  padding: 50px 50px 39px;
+  box-shadow: 0 10px 24px rgba(black, 0.06);
+  background-size: contain;
+  z-index: 1;
+
+  h6 {
+    font-weight: 700;
+  }
+
+  &.s-overlay:before {
+    background-color: $lightColor;
+    opacity: 1;
+    transition: .4s ease;
+  }
+
+  &:hover {
+    &.s-overlay:before {
+      background-color: rgba($darkgreyColorRgb, 0.92);
+    }
+
+    i,
+    h6,
+    p {
+      color: $lightColor;
+    }
+
+    a:hover,
+    a:hover i {
+      color: $colorMain;
+    }
+  }
+}

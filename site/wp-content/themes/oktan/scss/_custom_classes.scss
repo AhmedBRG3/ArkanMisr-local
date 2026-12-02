@@ -1,0 +1,292 @@
+/*
+** Custom Classes
+*/
+
+.img-wrap.img-signature {
+  display: inline-block;
+  margin-left: 30px;
+  margin-bottom: 5px;
+
+  @media (min-width: 992px) {
+    margin-left: 50px;
+  }
+}
+
+.big-rounded-input {
+  input.form-control {
+    height: 60px !important;
+    border-radius: 50px;
+  }
+
+  .ajax-loader {
+    display: none !important;
+  }
+}
+
+form .bordered-input {
+  input:not([type=submit]) {
+    font-size: 14px;
+    font-weight: 300;
+    padding: 2px 0 7px;
+    border-width: 0 0 2px 0;
+    border-bottom-color: rgba($lightColor, 0.2);
+    border-radius: 0;
+  }
+
+  [type=submit] {
+    border-width: 1px;
+
+    @media (min-width: 1200px) {
+      margin-top: -19px;
+    }
+  }
+}
+
+
+.rounded-top-left {
+  border-radius: 5px 5px 0 0;
+}
+
+.rounded-right-bottom {
+  border-radius: 0 5px 5px 0;
+}
+
+.btn.w-170.big-btn {
+  min-width: 170px;
+  padding: 20px 35px;
+}
+
+.widget_bloginfo2 .widget_bloginfo {
+  .logo {
+    margin-top: -28px;
+    margin-bottom: 32px;
+  }
+}
+
+.page_header_side.header-special .big-title .widget>h3 {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.rounded-input {
+  .form-control.mailchimp_email {
+    height: 60px !important;
+    border-radius: 50px;
+  }
+
+  button {
+    bottom: 23px;
+
+    &:before {
+      color: $darkgreyColor;
+    }
+  }
+}
+
+.s-overlay-light.s-overlay:before {
+  opacity: 0.9;
+}
+
+
+.s-overlay-lighten .column-overlay:before {
+  opacity: 0.7;
+}
+
+.s-overlay-darken.s-overlay:before {
+  opacity: 0.96;
+}
+
+@media (min-width: 992px) {
+  .pl-0>.p-lg-40 {
+    padding-left: 0;
+  }
+}
+
+@media (min-width: 992px) {
+  .map-height {
+
+    .fw-map,
+    >div {
+      height: 100%;
+
+      .fw-map-canvas {
+        min-height: 100%;
+      }
+    }
+  }
+}
+
+@media (min-width: 992px) {
+  .animated-col {
+    position: relative;
+    transition: 0.3s ease-in-out;
+
+    &:hover {
+      transform: translateY(-15px);
+    }
+  }
+}
+
+i.fz-12.ml-10.icon-right-arrow {
+  font-size: 12px;
+  margin-left: 10px;
+}
+
+.inline-heading {
+  h4.special-heading {
+    margin-right: 21px !important;
+  }
+
+  .special-heading {
+    width: auto;
+    line-height: 1;
+
+    span {
+      line-height: 1;
+    }
+  }
+}
+
+.form-wrapper.big-centered-input {
+  form {
+
+    input:not(.btn),
+    textarea {
+      text-align: center;
+    }
+
+    input.form-control:not(.btn) {
+      height: 60px !important;
+    }
+  }
+}
+
+form {
+  .form-wrapper.big-centered-input {
+
+    input:not(.btn),
+    textarea {
+      text-align: center;
+    }
+
+    input.form-control:not(.btn) {
+      height: 60px !important;
+    }
+  }
+}
+
+.marked-background.special-heading {
+  position: relative;
+
+  &:before {
+    content: '';
+    position: absolute;
+    top: -12px;
+    left: -38px;
+    width: 213px;
+    height: 100px;
+    background-color: $darkFontColor2;
+    opacity: 0.5;
+  }
+}
+
+.btn-not-rounded {
+  .btn.btn-outline-maincolor.btn-rounded {
+    border-radius: 0;
+  }
+}
+
+.col-border-none {
+  border: 0;
+}
+
+.color-transparent.cs {
+  background-color: transparent;
+}
+
+.hide-col-bg {
+  background-color: transparent !important;
+}
+
+.icon-box.fw-counter2.counter-style2 {
+  padding: 14px 0 5px 0;
+
+  h3 {
+    color: $lightColor;
+    font-weight: 700;
+  }
+
+  p {
+    font-weight: 500;
+    color: $darkgreyColor;
+    margin-top: 5px;
+  }
+}
+
+@media (min-width: 992px) {
+  .has-left-border {
+    border-left: 2px solid rgba($lightColor, 0.4);
+  }
+}
+
+.portfolio-absolute-col {
+  @media (min-width: 1200px) {
+    position: absolute;
+    right: -44.6%;
+    left: auto;
+    max-width: 100%;
+  }
+
+  @media (min-width: 1600px) {
+    right: -15.6%;
+    max-width: 67%;
+  }
+}
+
+.tag-maincolor {
+  .tagcloud a {
+    background: $colorMain;
+    border-radius: 0;
+
+    &:hover {
+      background-color: $darkgreyColor;
+    }
+  }
+}
+
+.step-gorizontal.number-color-main .step .step-number {
+  background: transparent;
+  color: $colorMain;
+  -webkit-text-fill-color: $colorMain;
+}
+
+@media (max-width: 1199px) {
+  .p-col-15 .p-xl-50 {
+    padding: 15px;
+  }
+}
+
+.signature-bordered {
+  justify-content: flex-start;
+
+  .signature-image {
+    max-width: 70px;
+    margin-right: 50px;
+  }
+
+  .signature-content {
+    border-left: 2px solid $colorMain;
+    padding-left: 50px;
+  }
+}
+
+.parallax-scene .scene.parallax-layers .parallax-layer.scene-top-left.layer-bg {
+  opacity: 0.03;
+
+  @media (min-width: 992px) {
+    width: 175%;
+    max-width: 175%;
+    left: -25% !important;
+    top: -30% !important;
+  }
+}

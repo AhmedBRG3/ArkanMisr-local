@@ -1,0 +1,21 @@
+#ub-ext-backups-status {
+	font-size: 13px;
+	font-weight: normal;
+}
+
+#ub-ext-backups-status img {
+	vertical-align: text-bottom;
+}
+
+#ub-ext-backups-archives table thead,
+#ub-ext-backups-archives table tfoot,
+#ub-ext-backups-archives .tablenav.bottom .tablenav-pages,
+#ub-ext-backups-archives .tablenav .bulkactions,
+#ub-ext-backups-archives.no-archives .tablenav {
+	display: none;
+}
+
+.ub-ext-backups-description ul {
+	list-style-type: disc;
+	padding-left: 18px;
+}
